@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated reports
+*.xlsx
+*.xls
+reports/
+outputs/
+
+# Local files
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
